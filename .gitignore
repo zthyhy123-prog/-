@@ -1,0 +1,16 @@
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local-only raw chat media. Prefer uploading redacted/transcribed Markdown.
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+
+# Temporary files
+*.tmp
+*.bak
+~$*
